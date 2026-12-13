@@ -1,0 +1,10 @@
+C:\Users\smy\Desktop\personelmaas\bin\Debug\personelmaas.exe.config
+C:\Users\smy\Desktop\personelmaas\bin\Debug\personelmaas.exe
+C:\Users\smy\Desktop\personelmaas\bin\Debug\personelmaas.pdb
+C:\Users\smy\Desktop\personelmaas\obj\Debug\personelmaas.csproj.AssemblyReference.cache
+C:\Users\smy\Desktop\personelmaas\obj\Debug\personelmaas.Form1.resources
+C:\Users\smy\Desktop\personelmaas\obj\Debug\personelmaas.Properties.Resources.resources
+C:\Users\smy\Desktop\personelmaas\obj\Debug\personelmaas.csproj.GenerateResource.cache
+C:\Users\smy\Desktop\personelmaas\obj\Debug\personelmaas.csproj.CoreCompileInputs.cache
+C:\Users\smy\Desktop\personelmaas\obj\Debug\personelmaas.exe
+C:\Users\smy\Desktop\personelmaas\obj\Debug\personelmaas.pdb
